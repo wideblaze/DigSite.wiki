@@ -1,3 +1,3 @@
-Frequently Asked Questions
+[Frequently Asked Questions](https://github.com/wideblaze/DigSite/wiki/Frequently-Asked-Questions)
 
 [TIPS](https://github.com/wideblaze/DigSite/wiki/TIPS)
