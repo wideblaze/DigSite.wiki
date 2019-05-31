@@ -1,4 +1,4 @@
-#Tips
+## Tips
 
 1) Check your in-game NPC Quests Log by opening your inventory and clicking in quest tab located on the upper right. It's a book labeled "Quest(L)"
 2) Unlit torches found in the world can be relit with a matchbook or flint and steel. You do not have to pick them up to relight (which also works). They cannot be relit with just another torch.
