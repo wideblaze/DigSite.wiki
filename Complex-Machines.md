@@ -1,11 +1,30 @@
-<details><summary>CLICK ME</summary>
+WARNING SPOILERS!
+
+<details><summary>Overview</summary>
 <p>
+DigSite contains a series of hidden stations. Some of the stations contain complex multiblock
+</p>
+</details>
 
-#### yes, even hidden code blocks!
 
-```python
-print("hello world!")
-```
+WARNING SPOILERS!
 
+
+
+WARNING SPOILERS!
+
+<details><summary>Early Game</summary>
+<p>
+</p>
+</details>
+
+<details><summary>Mid Game</summary>
+<p>
+</p>
+</details>
+
+
+<details><summary>Late Game</summary>
+<p>
 </p>
 </details>
