@@ -14,7 +14,7 @@ WARNING SPOILERS!
 <details><summary>Early Game</summary>
 <p>
 <ul>
-<a href=""></a>
+<li><a href=""></a></li>
 </ul>
 </p>
 </details>
@@ -22,9 +22,9 @@ WARNING SPOILERS!
 <details><summary>Mid Game</summary>
 <p>
 <ul>
-<a href="https://www.youtube.com/watch?v=hRe-nPCciXA">Deep MOB Learning</a>
-<a href="https://www.youtube.com/watch?v=gC01343Cc-Y">Mekanism Boiler</a>
-<a href="https://www.youtube.com/watch?v=lDK2MxQrYHU">Turbine</a>
+<li><a href="https://www.youtube.com/watch?v=hRe-nPCciXA">Deep MOB Learning</a></li>
+<li><a href="https://www.youtube.com/watch?v=gC01343Cc-Y">Mekanism Boiler</a></li>
+<li><a href="https://www.youtube.com/watch?v=lDK2MxQrYHU">Turbine</a></li>
 </ul>
 </p>
 </details>
@@ -33,9 +33,9 @@ WARNING SPOILERS!
 <details><summary>Late Game</summary>
 <p>
 <ul>
-<a href="https://www.youtube.com/watch?v=AjrMS4EhBEU&t=32s">Applied Energistics 2</a>
-<a href="https://www.youtube.com/watch?v=AjrMS4EhBEU&t=32s">Extreme Reactor</a>
-<a href="https://www.youtube.com/watch?v=ZfXfhJkwhJE">Pneumaticcraft Helmet</a>
+<li><a href="https://www.youtube.com/watch?v=AjrMS4EhBEU&t=32s">Applied Energistics 2</a></li>
+<li><a href="https://www.youtube.com/watch?v=AjrMS4EhBEU&t=32s">Extreme Reactor</a></li>
+<li><a href="https://www.youtube.com/watch?v=ZfXfhJkwhJE">Pneumaticcraft Helmet</a></li>
 
 </ul>
 </p>
@@ -44,9 +44,8 @@ WARNING SPOILERS!
 <details><summary>End Game</summary>
 <p>
 <ul>
-<a href="https://www.youtube.com/watch?v=ncMxajVZPcs">Fusion Crafting</a>
+<li><a href="https://www.youtube.com/watch?v=ncMxajVZPcs">Fusion Crafting</a></li>
 </ul>
 </p>
 </details>
-
 
