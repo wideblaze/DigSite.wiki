@@ -23,6 +23,7 @@ WARNING SPOILERS!
 <p>
 <ul>
 <li><a href="https://www.youtube.com/watch?v=hRe-nPCciXA">Deep MOB Learning</a></li>
+<li><a href="https://www.youtube.com/watch?v=AVTXbX94jvs">Flux Networks</a></li>
 <li><a href="https://www.youtube.com/watch?v=gC01343Cc-Y">Mekanism Boiler</a></li>
 <li><a href="https://www.youtube.com/watch?v=lDK2MxQrYHU">Turbine</a></li>
 </ul>
@@ -48,4 +49,3 @@ WARNING SPOILERS!
 </ul>
 </p>
 </details>
-
