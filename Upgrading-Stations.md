@@ -1,33 +1,34 @@
 WARNING SPOILERS!
-
 <details><summary>Overview</summary>
 <p>
 DigSite contains a series of hidden stations. Some of the stations contain complex multiblock machines. Some of these machines can be greatly enhanced by upgrading. However, this is not required to win the game.
 
-This page is intended to help players quickly find helpful resources on The Internet.
+This page is intended to help players quickly find helpful resources on The Internet if they choose to do so.
 
+If I get around to it I will make some more specific quick videos replace these.
 </p>
 </details>
 
 
 WARNING SPOILERS!
-
-
-
-WARNING SPOILERS!
-
 <details><summary>Early Game</summary>
 <p>
+* 
 </p>
 </details>
 
 <details><summary>Mid Game</summary>
 <p>
+* Deep MOB Learning
+* [Mekanism Boiler](https://www.youtube.com/watch?v=gC01343Cc-Y)
+* [Turbine](https://www.youtube.com/watch?v=lDK2MxQrYHU)
 </p>
 </details>
 
 
 <details><summary>Late Game</summary>
 <p>
+* [Applied Energistics 2](https://www.youtube.com/watch?v=AjrMS4EhBEU&t=32s)
+* Extreme Reactor
 </p>
 </details>
