@@ -28,6 +28,7 @@ WARNING SPOILERS!
 
 <details><summary>Late Game</summary>
 <p>
+* <a href="https://www.youtube.com/watch?v=AjrMS4EhBEU&t=32s">Applied Energistics 2</a>
 * [Applied Energistics 2](https://www.youtube.com/watch?v=AjrMS4EhBEU&t=32s)
 * Extreme Reactor
 </p>
