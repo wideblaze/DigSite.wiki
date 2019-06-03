@@ -15,3 +15,4 @@
 1. If you think you have completed an NPC quest but the game doesn't say so yet -- see #1. It usually tells you what needs to be done. Usually, you need to get close to a location sensor (clue book) or talk to the old fisherman.
 1. When you complete a location quest usually there is a clue book nearby. Reading is optional but can be helpful.
 1. When trading with an NPC right-click on inventory slot will place bought item in your inventory. Or, you can toss on ground and pickup.
+1. You do not have to complete every quest in the questbook. These quests are to help you understand game mechanics.
