@@ -1,3 +1,7 @@
+Q: The modpack was updated, do I need to restart?
+
+a: Read the changelog for the release. If there is a major change to the MAP then you will need to restart. It will say so in the changelog. REQUIRED restart means yes. RECOMMENDED restarts means it's up to you. Since this modpack is MAP based -- a restart is the only way for any MAP changes to be present in your world. 
+
 Q: Can I run it with x RAM?
 
 a: Maybe -- let me know it it works. Minimum suggested is 4GB
@@ -20,7 +24,7 @@ a: You have to use an NBT editor like [NBTExplorer](http://www.minecraftforum.ne
 
 Q: Can I play in Peaceful difficulty?
 
-a: Yes and No. You will not be able to Level up or get access to certain resources (see Deep Mob Learning in JEI) in peaceful mode. So you may get stuck.
+a: Yes and No. It's cheating. You will not be able to Level up or get access to certain resources (see Deep Mob Learning in JEI) in peaceful mode. So you will get stuck at some point.
 
 Q: How can I enter creative mode?
 
