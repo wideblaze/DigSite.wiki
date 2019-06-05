@@ -16,7 +16,7 @@ a: No. Multiplayer is considered to be cooperative. Due to the nature of how the
 
 Q: How do I play with Hardcore Mode
 
-a: Looking into it. I think you can just adjust that in the gamerules.cfg file. Or you might have to use a NBT editor to do that.
+a: You have to use an NBT editor like [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer-nbt-editor-for-windows-and-mac/)to do that. level.dat > Data > hardcore  (change value to 1 and save)
 
 Q: Can I play in Peaceful difficulty?
 
