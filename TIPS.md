@@ -16,3 +16,5 @@
 1. When you complete a location quest usually there is a clue book nearby. Reading is optional but can be helpful.
 1. When trading with an NPC right-click on inventory slot will place bought item in your inventory. Or, you can toss on ground and pickup.
 1. You do not have to complete every quest in the questbook. These quests are to help you understand game mechanics.
+1. If you walk into coal gas -- the world will become foggy. "Wash your eyes in water" to clear. IE go for a swim.
+1. If you walk into an extremely polluted area the world may go dark, foggy, and you may start taking damage. Leave that area immediately. See questbook for details on how to mitigate. 
