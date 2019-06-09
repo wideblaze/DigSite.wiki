@@ -18,4 +18,4 @@
 1. You do not have to complete every quest in the questbook. These quests are to help you understand game mechanics.
 1. If you walk into coal gas (emitted when you mine coal) -- the world will become foggy. "Wash your eyes in water" to clear. IE go for a quick swim underwater.
 1. If you walk into an extremely polluted area the world may go dark, foggy, and you may start taking damage. Leave that area immediately. See questbook for details on how to mitigate. 
-1. If pressure chamber is not working as expected (no "steam" graphic in the chamber) Closed game and restart might fix. 
+1. If pressure chamber is not working as expected (no "steam" graphic in the chamber) Close game and restart might fix. 
