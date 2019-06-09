@@ -6,9 +6,9 @@ Q: Can I run it with x RAM?
 
 a: Maybe -- let me know it it works. Minimum suggested is 4GB
 
-Q: Is there a Server File?
+Q: Is there a Server Pack?
 
-a: Coming "soon"
+a: Yes
 
 Q: Is there a public server?
 
