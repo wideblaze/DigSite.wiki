@@ -18,6 +18,10 @@ Q: In Multi-player, does each player get their own map?
 
 a: No. Multiplayer is considered to be cooperative. Due to the nature of how the map was created for this modpack -- it is not possible for each player to get their own map without a complete redo of modpack. I'm not interested in doing that.
 
+Q: Can I use Optifine, shaders, resource packs?
+
+a: Using these might uncover hidden blocks or cause render glitches esp. when using portal gun. However, if you are ok with these minor issues then yes. 
+
 Q: How do I play with Hardcore Mode
 
 a: You have to use an NBT editor like [NBTExplorer](http://www.minecraftforum.net/topic/840677-nbtexplorer-nbt-editor-for-windows-and-mac/) to do that. level.dat > Data > hardcore  (change value to 1 and save)
@@ -30,6 +34,6 @@ Q: How can I enter creative mode?
 
 a: That is cheating. Don't cheat yourself. If it is required to correct an issue you can open the world in LAN mode with cheats enabled.
 
-Q: Can I stream or post videos on YouTube of this pack?
+Q: Can I stream the pack on Twitch, post videos on YouTube, etc... of this pack?
 
 a: Yes, please do. I'd like to hear about it but not required.
