@@ -4,7 +4,7 @@ a: Read the changelog for the release. If there is a major change to the MAP the
 
 Q: Can I run it with x RAM?
 
-a: Maybe -- let me know it it works. Minimum suggested is 4GB
+a: Probably -- let me know if it works. Minimum suggested is 4GB
 
 Q: Is there a Server Pack?
 
