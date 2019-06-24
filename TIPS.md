@@ -6,7 +6,7 @@
 1. Chunkload areas so they stay loaded when you leave the area. This is useful for things you want to always be running. Press "E", Click the Map symbol on the left side, Left click on the map to Claim a Chunk (it should turn green) Now Shift-Left-Click the same chunk to Chunk Load it. (turns red)
 1. Set waypoints "b" when you find new areas -- makes it easier to go back to them later.
 1. Check for keybind conflicts: Game Settings: Control
-1. Clicking on golden apple in questbook (upper-right) will collect all completed quest rewards at once. This saves you from having to click each reward separately.
+1. Clicking on golden bag in questbook (upper-right) will collect all completed quest rewards at once. This saves you from having to click each reward separately.
 1. If you are stuck... check your NPC Quests Log (see #1) for what to do next. If it's blank -- you may not have talked with the old fisherman quest starter at the beginning of the game.
 1. The Factions tab on the inventory screen is not needed for any purpose.
 1. Early game leather armor full set is strongly recommended. You will not likely get better armor for some time.
