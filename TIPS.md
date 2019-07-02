@@ -1,4 +1,4 @@
-1. Take your time and enjoy the ride. The pack progresses very quickly and before you are quite ready, the game is at the end. Remember, you can play it "for the 1st time" only once. The surprising builds, storyline, and secrets behind every corner are worth checking out. It's fun to roleplay and immerse yourself in the story.
+1. Take your time and enjoy the ride. The pack progresses very quickly and before you are quite ready, the game is at the end. Remember, you can play it "for the 1st time" only once. The surprising builds, storyline, and secrets behind every corner are worth leisurely checking out. It's fun to roleplay and immerse yourself in the story.
 1. Check your in-game NPC Quests Log by opening your inventory and clicking in quest tab located on the upper right. It's a book labeled "Quest(L)"
 1. Unlit torches found in the world can be relit with a matchbook or flint and steel. You do not have to pick them up to relight (which also works). They cannot be relit with just another torch.
 1. If you lose your questbook -- open your inventory and click on questbook on the upper left
