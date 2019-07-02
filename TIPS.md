@@ -2,7 +2,7 @@
 1. Check your in-game NPC Quests Log by opening your inventory and clicking in quest tab located on the upper right. It's a book labeled "Quest(L)"
 1. Unlit torches found in the world can be relit with a matchbook or flint and steel. You do not have to pick them up to relight (which also works). They cannot be relit with just another torch.
 1. If you lose your questbook -- open your inventory and click on questbook on the upper left
-1. If your minimap coordinates are greater than 600 or less than -600 you are outside of the in-game questing area. Feel free to explore and gather resource but you won't find and in-game questing locations or stations.
+1. If your minimap coordinates are greater than 600 or less than -600 you are outside of the in-game questing area. Feel free to explore and gather resource but you won't find any "in-game questing locations" or stations.
 1. Chunkload areas so they stay loaded when you leave the area. This is useful for things you want to always be running. Press "E", Click the Map symbol on the left side, Left click on the map to Claim a Chunk (it should turn green) Now Shift-Left-Click the same chunk to Chunk Load it. (turns red)
 1. Set waypoints "b" when you find new areas -- makes it easier to go back to them later.
 1. Check for keybind conflicts: Game Settings: Control
