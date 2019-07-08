@@ -5,6 +5,7 @@
 1. If your minimap coordinates are greater than 600 or less than -600 you are outside of the in-game questing area. Feel free to explore and gather resource but you won't find any "in-game questing locations" or stations.
 1. Chunkload areas so they stay loaded when you leave the area. This is useful for things you want to always be running. Press "E", Click the Map symbol on the left side, Left click on the map to Claim a Chunk (it should turn green) Now Shift-Left-Click the same chunk to Chunk Load it. (turns red)
 1. Set waypoints "b" when you find new areas -- makes it easier to go back to them later.
+1. Some caution should be taken when attacking hostile mobs -- nearby mobs (including enderman) will target you.
 1. Check for keybind conflicts: Game Settings: Control
 1. Clicking on golden bag in questbook (upper-right) will collect all completed quest rewards at once. This saves you from having to click each reward separately.
 1. If you are stuck... check your NPC Quests Log (see #1) for what to do next. If it's blank -- you may not have talked with the old fisherman quest starter at the beginning of the game.
