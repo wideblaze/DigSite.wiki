@@ -1,6 +1,6 @@
 Q: The modpack was updated, do I need to restart?
 
-a: No, but maybe. I do everything I can to avoid this. Read the changelog for the release. If there is a major change to the MAP then you may need to restart. It will say so in the changelog. REQUIRED restart means yes. RECOMMENDED restarts means it's up to you. Since this modpack is MAP based -- a restart is the only way for any MAP changes to be present in your world.
+a: No, but you may want to. I do everything I can to avoid requiring this. Read the changelog for the release. If there is a major fix to the MAP then you may need to restart if I completely broke a release. It will say so in the changelog. REQUIRED restart means yes -- it will say what versions were broke. RECOMMENDED restart means it's up to you. Since this modpack is MAP based -- a restart is the only way for any MAP changes to be present in your world.
 
 Q: Can I run it with x RAM?
 
