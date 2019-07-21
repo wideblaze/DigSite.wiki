@@ -14,6 +14,10 @@ Q: Is there a public server?
 
 a: Nope
 
+Q: Can I play with more than 4 players?
+
+a: Yes. However -- things can get a bit out of hand if players are not working together co-op. Early players can grief / loot key areas making it very difficult for later players
+
 Q: In Multi-player, does each player get their own map?
 
 a: No. Multiplayer is considered to be cooperative. Due to the nature of how the map was created for this modpack -- it is not possible for each player to get their own map without a complete redo of modpack. I'm not interested in doing that.
