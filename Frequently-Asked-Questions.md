@@ -1,6 +1,12 @@
+Q: Since the modpack is for beginners, is it too easy? 
+
+a: No. It's actually quite challenging. You will be killed -- and often. The beginner difficulty is really associated with modded minecraft knowledge level needed to play. Many modpacks require hours of watching youtube videos just to understand how to do things. This modpack does not.
+
 Q: The modpack was updated, do I need to restart?
 
-a: No, but you may want to. I do everything I can to avoid requiring this. Read the changelog for the release. If there is a major fix to the MAP then you may need to restart if I completely broke a release. It will say so in the changelog. REQUIRED restart means yes -- it will say what versions were broke. RECOMMENDED restart means it's up to you. Since this modpack is MAP based -- a restart is the only way for any MAP changes to be present in your world.
+a: No, but you still may want to if there are changes you want. Since this modpack is MAP based -- a restart is the only way for any MAP changes to be present in your world.
+
+Read the changelog for the release. If there is a major fix to the MAP then you MAY need to restart if I completely broke a release. It will say so in the changelog. REQUIRED restart means yes -- it will say what versions were broke. I do everything I can to avoid requiring this.
 
 Q: Can I run it with x RAM?
 
