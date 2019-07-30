@@ -18,7 +18,7 @@ a: Yes
 
 Q: Is there a public server?
 
-a: Nope
+a: Sometimes -- [go to the #events discord channel.](https://discord.gg/DdxeYyk)
 
 Q: Can I play with more than 4 players?
 
