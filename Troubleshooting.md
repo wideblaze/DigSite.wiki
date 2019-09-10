@@ -23,7 +23,7 @@
 ## I found a bug!
 * Please report it here: [DigSite Issues Log](https://github.com/wideblaze/DigSite/issues)
 
-# Server Issues:
+# Multi-player Server Issues:
 ## How do I install the DigSite server?
 * Easiest option is to find a provider such as [Akliz](https://www.akliz.net/wideblaze) that has a [DigSite Server 1-click install](https://www.akliz.net/wideblaze).
 * Do it yourself: Download the DigSite server from the additional files on CurseForge and read the [settings info](https://github.com/wideblaze/DigSite/blob/master/server-source-files/DigSite-README.md) and [install instructions](https://github.com/wideblaze/DigSite/blob/master/server-source-files/ATM-README.md)
