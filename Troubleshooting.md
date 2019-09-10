@@ -46,9 +46,9 @@
 * You need to set up your network so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+home+network)
 
 
-## The map is a random location -- not the DigSite Quest Map
+## The map is a random location, not the DigSite Quest Map
 * This happens if the "world" directory is not named "world" when the server is first started. It generates a random world. This happens because some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Verify you have both a "world" and "world-new" directory. Then be sure the server is stopped. Then delete "world" directory or rename it. Finally, rename "world-new" to "world" and then restart server.  
-* If you uploaded the pack yourself -- make sure the upload process completed correctly
+* If you uploaded the pack yourself, make sure the upload process completed correctly
 
 ## How do I become admin on a server?
 * Start your server. From the server console type "op <your_user_name>". You can now switch to creative mode and run server commands.
