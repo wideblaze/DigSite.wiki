@@ -20,4 +20,29 @@
 ## I found a bug!
 * Please report it here: [DigSite Issues Log](https://github.com/wideblaze/DigSite/issues)
 
-# Server Issues
+# Server Issues:
+## How do I install the DigSite server?
+* Easiest option is to find a provider such as [Akliz](https://www.akliz.net/wideblaze) that has a [DigSite Server 1-click install](https://www.akliz.net/wideblaze).
+* Do it yourself: Download the DigSite server from the additional files on CurseForge and read the [settings info](https://github.com/wideblaze/DigSite/blob/master/server-source-files/DigSite-README.md) and [install instructions](https://github.com/wideblaze/DigSite/blob/master/server-source-files/ATM-README.md)
+
+## I can't start my server
+* If you are using a server provider, please contact them for support.
+* Look at server logs/lastest.log / logs/debug.log for clues
+
+
+## I can't connect to my server
+* Check that your server is running
+* Check that you have the correct IP / port #
+* Check 
+
+## My friends can't connect to the server on my computer
+* You need to set up your network so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+home+network)
+
+## I get disconnected when I try to connect
+* Make sure the client and server version match exactly
+* Make sure you are whitelisted / not banned 
+
+## The map is a random location -- not the DigSite Map
+* This happens if the "world" directory is not named "world". Most server provider 1-click installs name it "world-new" in order to not overwrite and existing world. Simply rename it to "world" 
+
+
