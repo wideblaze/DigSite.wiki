@@ -23,4 +23,4 @@
 1. If you walk into coal gas (emitted when you mine coal) -- the world will become foggy. "Wash your eyes in water" to clear. IE go for a quick swim underwater.
 1. If you walk into an extremely polluted area the world may go dark, foggy, and you may start taking damage. Leave that area immediately. See questbook for details on how to mitigate. 
 1. If you die and don't find your grave where you died -- it can appear in the first empty block with visibility to sky above where you died. This tends to happen underground in coal dust or if you fall down an elevator shaft.
-1. Hostile mobs can have 0-4 levels. Named mobs with levels (stars) have extra strength and abilities.
+1. Champion mobs with levels (1-4 stars) have extra strength and abilities.
