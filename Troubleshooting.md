@@ -1,6 +1,6 @@
 # Install Issues:
-## How do I install the pack? I downloaded it from Curse Forge but Minecraft just loads as vanilla?
-* DigSite needs to be installed using the [Twitch Launcher](https://www.twitch.tv/downloads) After you install that, Start the Twitch Launcher > Click on "MODS" top navigation > Minecraft > Browse Modpacks > Search for DigSite > Install
+## How do I install the DigSite modpack? I downloaded it from Curse Forge but Minecraft just loads as vanilla?
+* DigSite needs to be installed using the [Twitch Launcher](https://www.twitch.tv/downloads) After you install that, Start the Twitch Launcher > Click on "MODS" top navigation > Minecraft > Browse Modpacks > Search for "DigSite" > Install
 
 ## The pack won't download or some mod fails to download
 * Curse Forge often has temporary issues where files can not be downloaded. Try again (and keep trying if needed) in a few minutes. Unfortunately, this can take some time to clear.
