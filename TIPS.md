@@ -24,3 +24,4 @@
 1. If you walk into an extremely polluted area the world may go dark, foggy, and you may start taking damage. Leave that area immediately. See questbook for details on how to mitigate. 
 1. If pressure chamber is not working as expected (showing pressure but no "steam" graphic in the chamber) Close game and restart might fix. 
 1. If you die and don't find your grave where you died -- it can appear in the first empty block with visibility to sky above where you died. This tends to happen underground in coal dust or if you fall down an elevator shaft.
+1. Hostile mobs can have 0-4 levels. Named mobs with levels (stars) have extra strength and abilities.
