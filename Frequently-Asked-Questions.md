@@ -1,3 +1,5 @@
+[Click Here for solutions to common technical issues.](https://github.com/wideblaze/DigSite/wiki/Troubleshooting)`
+
 Q: Since the modpack is for beginners, is it too easy? 
 
 a: No. It's actually quite challenging. You will be killed -- and often. The beginner difficulty is really associated with modded minecraft knowledge level needed to play. Many modpacks require hours of watching youtube videos just to understand how to do things. This modpack does not.
