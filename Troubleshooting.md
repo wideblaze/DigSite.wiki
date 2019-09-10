@@ -49,5 +49,8 @@
 * This happens if the "world" directory is not named "world" when the server is first started. It generates a random world. This happens because some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Verify you have both a "world" and "world-new" directory. Then be sure the server is stopped. Then delete "world" directory or rename it. Finally, rename "world-new" to "world" and then restart server.  
 * If you uploaded the pack yourself -- make sure the upload process completed correctly
 
+## How do I become admin on a server?
+* Start youyr server. From the server console type "op <your_user_name>". You can now switch to creative mode and run server commands.
+
 # I didn't find the answer to my problem on this page
 * Ask your question on the [DigSite Discord](https://discord.gg/HZgrxSm) -- Don't expect an immediate response but people will help.
