@@ -1,4 +1,4 @@
-[Click Here for solutions to common technical issues.](https://github.com/wideblaze/DigSite/wiki/Troubleshooting)`
+** [Click Here for solutions to common technical issues.](https://github.com/wideblaze/DigSite/wiki/Troubleshooting) **
 
 Q: Since the modpack is for beginners, is it too easy? 
 
