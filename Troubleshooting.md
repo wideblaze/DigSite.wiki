@@ -33,7 +33,7 @@
 ## I can't connect to my server
 * Check that your server is running
 * Check that you have the correct IP / port #
-* Check 
+* Check to see if other people can not connect in order to determine if it is just you
 
 ## My friends can't connect to the server on my computer
 * You need to set up your network so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+home+network)
