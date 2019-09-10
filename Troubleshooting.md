@@ -2,6 +2,9 @@
 ## How do I install the DigSite modpack? I downloaded it from Curse Forge but Minecraft just loads as vanilla?
 * DigSite needs to be installed using the [Twitch Launcher](https://www.twitch.tv/downloads) After you install that, Start the Twitch Launcher > Click on "MODS" top navigation > Minecraft > Browse Modpacks > Search for "DigSite" > Install
 
+## I can't find the modpack install when I search for "Dig Site"
+* Use "DigSite" without a space when you search and the pack will show up. The curseforge search system doesn't do fuzzy matching. 
+
 ## The pack won't download or some mod fails to download
 * Curse Forge often has temporary issues where files can not be downloaded. Try again (and keep trying if needed) in a few minutes. Unfortunately, this can take some time to clear.
 
@@ -42,7 +45,7 @@
 * Make sure the client and server version match exactly
 * Make sure you are whitelisted / not banned 
 
-## The map is a random location -- not the DigSite Map
+## The map is a random location -- not the DigSite Quest Map
 * This happens if the "world" directory is not named "world" when the server is first started. It generates a random world. This happens because some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Verify you have both a "world" and "world-new" directory. Then be sure the server is stopped. Then delete "world" directory or rename it. Finally, rename "world-new" to "world" and then restart server.  
 * If you uploaded the pack yourself -- make sure the upload process completed correctly
 
