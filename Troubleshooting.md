@@ -43,6 +43,6 @@
 * Make sure you are whitelisted / not banned 
 
 ## The map is a random location -- not the DigSite Map
-* This happens if the "world" directory is not named "world". Most server provider 1-click installs name it "world-new" in order to not overwrite and existing world. Simply rename it to "world" 
+* This happens if the "world" directory is not named "world". Some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Simply rename it to "world" 
 
 
