@@ -43,8 +43,8 @@
 * Make sure you are whitelisted / not banned 
 
 ## The map is a random location -- not the DigSite Map
-* This happens if the "world" directory is not named "world". Some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Simply rename it to "world" 
+* This happens if the "world" directory is not named "world". Some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Verify you have both a "world" and "world-new" directory. Then be sure the server is stopped. Then delete "world" directory or rename it. Finally, rename "world-new" to "world".  
 * If you uploaded the pack yourself -- make sure the upload process completed correctly
 
 # I didn't find the answer to my problem on this page
-* Ask your question on the [DigSite Discord](https://discord.gg/HZgrxSm) -- Don't expect an immediate responce but people will help.
+* Ask your question on the [DigSite Discord](https://discord.gg/HZgrxSm) -- Don't expect an immediate response but people will help.
