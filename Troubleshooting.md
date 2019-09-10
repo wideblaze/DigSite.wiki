@@ -50,7 +50,7 @@
 * If you uploaded the pack yourself -- make sure the upload process completed correctly
 
 ## How do I become admin on a server?
-* Start youyr server. From the server console type "op <your_user_name>". You can now switch to creative mode and run server commands.
+* Start your server. From the server console type "op <your_user_name>". You can now switch to creative mode and run server commands.
 
 # I didn't find the answer to my problem on this page
 * Ask your question on the [DigSite Discord](https://discord.gg/HZgrxSm) -- Don't expect an immediate response but people will help.
