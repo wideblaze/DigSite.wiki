@@ -15,7 +15,7 @@
 # Crash Issues:
 ## My game crashed
 * Try to reload it. Modded Minecraft is held together with duct tape and bubble gum. Crashes will happen from time to time.
-## My game keeps crashing even after I reloaded it -- I can't get it to stop crashing
+## My game keeps crashing even after I reloaded it, I can't get it to stop crashing
 * Please report it here: [DigSite Issues Log](https://github.com/wideblaze/DigSite/issues). Please use [Pastebin](https://pastebin.com) or similar service to upload logs (latest.log) to issue report if you do not get a link from the crash screen.
 
 
