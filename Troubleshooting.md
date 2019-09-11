@@ -66,4 +66,5 @@ it may be helpful to delete all logs and try to start the server again in order 
 
 # I didn't find the answer to my problem on this page
 * Ask your question on the [DigSite Discord.](https://discord.gg/HZgrxSm) 
-* For best results, just ask the question directly, do not ask if you can ask a question. Don't expect an immediate response but people will try to help when they can.
+* For best results, just ask the question directly, do not ask if you can ask a question. 
+* Please allow time for a response, people will try to help when they can.
