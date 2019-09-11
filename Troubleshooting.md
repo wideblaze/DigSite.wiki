@@ -29,10 +29,12 @@
 * Do it yourself: Download the DigSite server from the additional files on CurseForge and read the [settings info](https://github.com/wideblaze/DigSite/blob/master/server-source-files/DigSite-README.md) and [install instructions](https://github.com/wideblaze/DigSite/blob/master/server-source-files/ATM-README.md)
 
 ## I can't start my server
-* Check server logs for clues: 
-    `logs/serverstart.log
+* Check server logs for clues:
+```
+    logs/serverstart.log
     logs/lastest.log
-    logs/debug.log`
+    logs/debug.log
+```
 * If you are using a server provider, please contact them for support on server starting.
 
 ## I can't connect to my server
