@@ -30,9 +30,9 @@
 
 ## I can't start my server
 * Check server logs for clues: 
-`logs/serverstart.log`
-`logs/lastest.log`
-`logs/debug.log`
+    `logs/serverstart.log
+    logs/lastest.log
+    logs/debug.log`
 * If you are using a server provider, please contact them for support on server starting.
 
 ## I can't connect to my server
