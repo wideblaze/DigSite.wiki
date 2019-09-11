@@ -47,7 +47,9 @@ it may be helpful to delete all logs and try to start the server again in order 
 
 ## I get disconnected when I try to connect
 * Make sure the client and server version match exactly
-* Make sure you are whitelisted / not banned 
+* Make sure you are whitelisted / not banned
+* Check to make sure server is not lagged out (cpu/memory)
+* Check server logs for clues
 
 ## My friends can't connect to the server on my home computer
 * You need to set up your home network to port forward so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+port+forward)
