@@ -31,9 +31,10 @@
 ## I can't start my server
 * Check server logs for clues:
 ```
-logs/serverstart.log   (contains start script info if you are using the provided script)
 logs/lastest.log       (primary log file for server, this is where to look)
 logs/debug.log         (additional info may be found here)
+
+logs/serverstart.log   (if you are using the provided script)
 ```
 it may be helpful to delete all logs and try to start the server again in order to reduce the size of the logs to review
 * check to make sure there is available disk space and memory
