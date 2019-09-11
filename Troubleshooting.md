@@ -35,6 +35,7 @@
     logs/lastest.log
     logs/debug.log
 ```
+it may be helpful to delete all logs and try to start the server again in order to reduce the size of the logs to review
 * If you are using a server provider, please contact them for support on server starting.
 
 ## I can't connect to my server
