@@ -65,4 +65,4 @@ it may be helpful to delete all logs and try to start the server again in order 
 * Start your server. From the server console type "op <your_user_name>". You can now switch to creative mode and run server commands. You do not need to restart server for this to take effect.
 
 # I didn't find the answer to my problem on this page
-* Ask your question on the [DigSite Discord](https://discord.gg/HZgrxSm)  Don't expect an immediate response but people will help.
+* Ask your question on the [DigSite Discord.](https://discord.gg/HZgrxSm) Don't expect an immediate response but people will help.
