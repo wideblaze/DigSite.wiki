@@ -42,8 +42,9 @@
 * Make sure the client and server version match exactly
 * Make sure you are whitelisted / not banned 
 
-## My friends can't connect to the server on my computer
-* You need to set up your network so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+home+network)
+## My friends can't connect to the server on my home computer
+* You need to set up your home network to port forward so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+port+forward)
+* Once setup -- you can check that port forwarding is set up correctly with this tool: [Open PortCheck Tool](https://www.yougetsignal.com/tools/open-ports/) 
 
 
 ## The map is a random location, not the DigSite Quest Map
