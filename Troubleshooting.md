@@ -9,7 +9,7 @@
 * Curse Forge often has temporary issues where files can not be downloaded. Try again (and keep trying if needed) in a few minutes. Unfortunately, this can take some time to clear.
 
 # Launch Issues:
-## I can't click play to start launching the pack
+## I can't click play to start launching the pack or the game crashed during the load.
 * Check your curse launcher settings is set to Native Launcher. Twitch Launcher > Settings > Minecraft > Launcher > Launcher Method: Native Launcher
 
 # Crash Issues:
