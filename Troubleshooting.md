@@ -10,8 +10,7 @@
 
 # Launch Issues:
 
-## If you are seeing an error that says: "Failed to download file, the file contents differ from what was expected.
-Name: jna-4.4.0.jar"
+## If you are seeing an error that says: "Failed to download file, the file contents differ from what was expected. Name: jna-4.4.0.jar"
 
 * This is a known Minecraft bug. Follow these instructions to fix: https://youtu.be/xAnj0aVDT1A
 
