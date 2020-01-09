@@ -9,6 +9,12 @@
 * Curse Forge often has temporary issues where files can not be downloaded. Try again (and keep trying if needed) in a few minutes. Unfortunately, this can take some time to clear.
 
 # Launch Issues:
+
+## If you are seeing an error that says: "Failed to download file, the file contents differ from what was expected.
+Name: jna-4.4.0.jar"
+
+* This is a known Minecraft bug. Follow these instructions to fix: https://youtu.be/xAnj0aVDT1A
+
 ## I can't click play to start launching the pack or the game crashed during the load.
 * Check your curse launcher settings is set to Native Launcher. Twitch Launcher > Settings > Minecraft > Launcher > Launcher Method: Native Launcher
 
