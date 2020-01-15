@@ -20,12 +20,12 @@
 <h2>Hidden Stations</h2>
 <details><summary>DigSite</summary>
 <ul>
-<li></li>
+<li>Really?! It's just west of the Old Fisherman at spawn.</li>
 </ul>
 </details>
 <details><summary>LucVille Warehouse</summary>
 <ul>
-<li></li>
+<li>Go down the LucVille well in the center of town</li>
 </ul>
 </details>
 <details><summary>The Squid</summary>
