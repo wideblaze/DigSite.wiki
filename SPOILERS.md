@@ -17,6 +17,22 @@
 </ul>
 </p>
 </details>
+
+
+<details><summary>Powering Sparrow Factory</summary>
+<p>
+<ul>
+<li>Solution A: The ME consumes more power than the turbine can produce. However, when unconnected, it can store enough power (1M RF) to run the ME for 3.5 minutes. So charge it up, make sure you have the materials you want to craft, connect the power, craft, disconnect, repeat as needed. There are ways to upgrade this system. 1) the ranch has an energy cell for another 2M RF storage, 2) you can add in the ranch solars and generator for 90RF/t ea
+</li>
+<li>Solution B: The turbine IRON BLOCKS coil can be upgraded to GOLD BLOCKS which should produce just enough power
+</li>
+<li>Solution C: complete the sparrow quest by getting the compressed diamond from the questbook diamonds must be compressed quest, and use the surface entrance to the flame instead of crafting a diamond pick
+</li>
+</ul>
+</p>
+</details>
+
+
 <h2>Hidden Stations</h2>
 <details><summary>DigSite</summary>
 <ul>
