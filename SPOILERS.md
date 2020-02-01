@@ -76,7 +76,7 @@
 <li>In the desert, the village surrounded by sulfer pollution</li>
 <li>Can enter AFTER completing quests at The Sparrow</li>
 <li>Surface entrance: break glass and jump in at building that looks like olympic torch</li>
-<li>DigSite entrance: main chamber, dig with diamond pick block behind chest in skystone meteor, use portals.</li>
+<li>DigSite entrance: main chamber, dig with diamond pick block behind chest in skystone meteor, use portals. This is where you find the portals, if you found them earlier, you can just use that entrance.</li>
 </ul>
 </details>
 <details><summary>Security Node / Core (Drew)</summary>
