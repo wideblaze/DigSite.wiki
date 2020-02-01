@@ -47,7 +47,7 @@
 <details><summary>The Squid</summary>
 <ul>
 <li>Found in the village of Serenity</li>
-<li>Take boat and west from Hamlet of Escent (x18, z117)</li>
+<li>Take boat and row west from Hamlet of Escent (x18, z117)</li>
 </ul>
 </details>
 <details><summary>The Ranch</summary>
