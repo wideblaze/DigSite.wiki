@@ -23,6 +23,16 @@
 ## My game keeps crashing even after I reloaded it, I can't get it to stop crashing
 * Please report it here: [DigSite Issues Log](https://github.com/wideblaze/DigSite/issues). Please use [Pastebin](https://pastebin.com) or similar service to upload logs (latest.log) to issue report if you do not get a link from the crash screen.
 
+# Lag Issues:
+## My Computer is a Potato
+* DigSite minimum recommended RAM is 4GB, however, it's a fairly lightweight pack and will run on as low as 2GB.
+### Video Settings for potatoes:
+* Particles: Minimum
+* Graphics: Fast (Instead of fancy)
+* Render distance: lower
+* Clouds: off
+* Smooth Lighting: Minimum
+* Turn off minimap when not using
 
 # Modpack Bugs:
 ## I found a bug!
