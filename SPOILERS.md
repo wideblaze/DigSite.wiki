@@ -37,6 +37,7 @@
 <details><summary>DigSite</summary>
 <ul>
 <li>Really dude?! It's just west of the Old Fisherman at spawn.</li>
+<li>It's in the Main Chamber, NOT the cave system</li>
 </ul>
 </details>
 <details><summary>LucVille Warehouse</summary>
