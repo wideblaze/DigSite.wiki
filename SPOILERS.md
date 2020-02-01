@@ -88,6 +88,8 @@
 </details>
 <details><summary>Madan (Slater)</summary>
 <ul>
-<li></li>
+<li>It's floating in water not the sky (but you can look to the sky to find it)</li>
+<li>Follow the coast west from x-262 z-447
+<li>Slater is in the second story of a cobblestone building there.</li>
 </ul>
 </details>
