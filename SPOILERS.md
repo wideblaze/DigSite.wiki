@@ -1,7 +1,7 @@
 <details><summary>Surviving DigSite Skeletons</summary>
 <p>
 <ul>
-<li>Solution A: Gear up full leather and stone sword, take FREE shield on front of LucVille blacksmith shop. Put shield in offhand. Enter DigSite with shield blocking (hold down right mouse button until skeleton shoot arrow, when blocked go in with sword for a quick slash and then immediately hold down right mouse button to oput shield up, repeat until skeleton(s) dead.</li>
+<li>Solution A: Gear up full leather and stone sword, take FREE shield on front of LucVille blacksmith shop. Put shield in offhand. Enter DigSite with shield blocking (hold down right mouse button until skeleton shoot arrow, when blocked go in with sword for a quick slash and then immediately hold down right mouse button to put shield up, repeat until skeleton(s) dead.</li>
 <li>Solution B: YOLO it like a pro.</li>
 <li>Solution C: You can bypass them by making a run for it deep into the site or dig into the site from another area.</li>
 </ul>
