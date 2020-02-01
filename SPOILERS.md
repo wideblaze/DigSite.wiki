@@ -33,10 +33,10 @@
 </details>
 
 
-<h2>Hidden Stations</h2>
+<h2>Hidden Stations (Don't click unless completely and hopelessly stuck)</h2>
 <details><summary>DigSite</summary>
 <ul>
-<li>Really?! It's just west of the Old Fisherman at spawn.</li>
+<li>Really dude?! It's just west of the Old Fisherman at spawn.</li>
 </ul>
 </details>
 <details><summary>LucVille Warehouse</summary>
@@ -46,32 +46,44 @@
 </details>
 <details><summary>The Squid</summary>
 <ul>
-<li></li>
+<li>Found in the village of Serenity</li>
+<li>Take boat and west from Hamlet of Escent (x18, z117)</li>
 </ul>
 </details>
 <details><summary>The Ranch</summary>
 <ul>
-<li></li>
+<li>870 block North"ish" from the Squid</li>
+<li>It's actually in a village Due North of LucVille</li>
+<li>Check the water there</li>
 </ul>
 </details>
 <details><summary>Pine Fresh (Tillman)</summary>
 <ul>
-<li></li>
+<li>Find the Spruce Pine Forrest (Taiga Biome starts x476, z207)</li>
+<li>Look in the sky for pollution to quickly locate village</li>
 </ul>
 </details>
 <details><summary>The Sparrow</summary>
 <ul>
-<li></li>
+<li>Mountain Range is Due south of Pine Fresh</li>
+<li>Tillman will give you exact coords</li>
+<li>Entrance is at highest point on east side of mountian. Jump in.</li>
 </ul>
 </details>
 <details><summary>The Flame</summary>
 <ul>
-<li></li>
+<li>In the desert, the village surrounded by sulfer pollution</li>
+<li>Can enter AFTER completing quests at The Sparrow</li>
+<li>Surface entrance: break glass and jump in at building that lopoks like olympic torch</li>
+<li>DigSite entrance: main chamber, dig with diamond pick block behind chest in skystone meteor, use portals.</li>
 </ul>
 </details>
 <details><summary>Security Node / Core (Drew)</summary>
 <ul>
-<li></li>
+<li>Near menacing tower in desert</li>
+<li>Dig (or just right-click block) at coordinates given by NoTekz Hacker in the Flame Level 3</li>
+<li>Take minecart to reach security node</li>
+<li>Need to do Slater questline to enter</li>
 </ul>
 </details>
 <details><summary>Madan (Slater)</summary>
