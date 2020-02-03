@@ -77,10 +77,13 @@ it may be helpful to delete all logs and try to start the server again in order 
 * You need to set up your home network to port forward so they can connect. [Google how to do this.](https://www.google.com/search?q=setup+minecraft+server+port+forward)
 * Once setup, you can check that port forwarding is working with this tool: [Open Port Check Tool](https://www.yougetsignal.com/tools/open-ports/) 
 
-
 ## The map is a random location, not the DigSite Quest Map
-* This happens if the "world" directory is not named "world" when the server is first started. It generates a random world. This happens because some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Verify you have both a "world" and "world-new" directory. Then be sure the server is stopped. Then delete "world" directory or rename it. Finally, rename "world-new" to "world" and then restart server.  
+
+* ALTERNOS users: The DigSite installer at Alternos does not install the world. You will have to do that yourself. 1) Create a zip of the DigSite template dir 2) upload to alternos https://www.youtube.com/watch?v=01UzrsP589E
+* ALL Others: This happens if the "world" directory is not named "world" when the server is first started. It generates a random world. This happens because some server provider 1-click installs name it "world-new" in order to not overwrite an existing world. Verify you have both a "world" and "world-new" directory. Then be sure the server is stopped. Then delete "world" directory or rename it. Finally, rename "world-new" to "world" and then restart server.  
 * If you uploaded the pack yourself, make sure the upload process completed correctly
+
+
 
 ## How do I become admin on my DigSite server?
 * Start your server. From the server console type "op <your_user_name>". You can now switch to creative mode and run server commands. You do not need to restart server for this to take effect.
