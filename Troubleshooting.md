@@ -17,6 +17,9 @@
 ## I can't click play to start launching the pack or the game crashed during the load.
 * Check your curse launcher settings is set to Native Launcher. Twitch Launcher > Settings > Minecraft > Launcher > Launcher Method: Native Launcher
 
+## If you get an error that says: "System Can't Find Specified File" when launching pack
+* Reinstall twitch: https://www.reddit.com/r/Twitch/comments/8kslnx/error_the_system_cant_find_the_specified_file/
+
 # Crash Issues:
 ## My game crashed
 * Try to reload it. Modded Minecraft is held together with duct tape and bubble gum. Crashes will happen from time to time.
