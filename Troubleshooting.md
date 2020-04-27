@@ -50,8 +50,7 @@
 
 ## Can't I just use "Open to LAN" instead of running a server?
 * Yes. If everyone is playing on the same network.
-* Yes. If you set up [port forwarding](https://www.howtogeek.com/289994/how-to-share-your-minecraft-game-over-the-internet/) if your friends are connecting across The Internet.
-* Note: The cons for doing this are: 1) you have to run it on your computer, 2) if you close Minecraft on your computer the game will not be available to other players, 3) your computer performance may be impacted, 4) it may lag for other players
+
 
 ## Can't I just use Hamachi instead of running a server?
 * It's possible. The recommendation is to use a server [and do port forwarding if running on your home computer] instead of Hamachi. It's up to you to decide if Hamachi (or like product) is a better choice for you. 
