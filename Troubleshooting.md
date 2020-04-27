@@ -53,7 +53,7 @@
 
 
 ## Can't I just use Hamachi instead of running a server?
-* It's possible. The recommendation is to use a server [and do port forwarding if running on your home computer] instead of Hamachi. It's up to you to decide if Hamachi (or like product) is a better choice for you. 
+* It's possible. The recommendation is to use a server [and do [port forwarding](https://www.howtogeek.com/289994/how-to-share-your-minecraft-game-over-the-internet/) if running on your home computer] instead of Hamachi. It's up to you to decide if Hamachi (or like product) is a better choice for you. 
 * My take is that Hamachi 1) requires installing additional proprietary software, 2) non-trivial [security concerns,](https://en.wikipedia.org/wiki/LogMeIn_Hamachi#Security) 3) You really need to trust the people you give access to, 4) limit of 5 computers connecting (free version), 5) it was created for VPNs and opens more access to your network than port forwarding
 * [Gamepedia Tutorials/Hamachi connection LAN](https://minecraft.gamepedia.com/Tutorials/Hamachi_connection_LAN)
 
