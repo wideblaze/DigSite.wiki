@@ -48,6 +48,11 @@
 * Easiest option is to find a provider such as [Akliz](https://www.akliz.net/wideblaze) that has a [DigSite Server 1-click install](https://www.akliz.net/wideblaze).
 * Do it yourself: Download the DigSiteServer from the additional files on [CurseForge](https://www.curseforge.com/minecraft/modpacks/digsite/files) unzip, and read the [settings info](https://github.com/wideblaze/DigSite/blob/master/server-source-files/DigSite-README.md) and [install instructions](https://github.com/wideblaze/DigSite/blob/master/server-source-files/ATM-README.md)
 
+## Can't I just use "Open to LAN" instead of running a server?
+* Yes. If everyone is playing on the same network.
+* Yes. If you set up [port forwarding](https://www.howtogeek.com/289994/how-to-share-your-minecraft-game-over-the-internet/) if your friends are connecting across The Internet.
+* Note: The cons for doing this are: 1) you have to run it on your computer, 2) if you close Minecraft on your computer the game will not be available to other players, 3) your computer performance may be impacted, 4) it may lag for other players
+
 ## Can't I just use Hamachi instead of running a server?
 * It's possible. The recommendation is to use a server [and do port forwarding if running on your home computer] instead of Hamachi. It's up to you to decide if Hamachi (or like product) is a better choice for you. 
 * My take is that Hamachi 1) requires installing additional proprietary software, 2) non-trivial [security concerns,](https://en.wikipedia.org/wiki/LogMeIn_Hamachi#Security) 3) You really need to trust the people you give access to, 4) limit of 5 computers connecting (free version), 5) it was created for VPNs and opens more access to your network than port forwarding
